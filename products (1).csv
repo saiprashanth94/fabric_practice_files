@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price
+1001,Pencil,Stationery,42.5
+1002,Notebook,Stationery,18.56
+1003,Backpack,Bags,133.95
+1004,Mouse,Electronics,155.75
+1005,Keyboard,Electronics,197.12
+1006,Headphones,Electronics,171.79
+1007,Bottle,Home,173.96
+1008,Mug,Home,79.12
+1009,T-Shirt,Apparel,93.42
+1010,Shoes,Apparel,167.65
